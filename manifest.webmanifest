@@ -1,0 +1,10 @@
+{
+  "name": "DiaCare AI",
+  "short_name": "DiaCare AI",
+  "description": "Multilingual medicine reminders and diabetes education",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#0b6e99",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
